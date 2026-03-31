@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Dexters | Digital Marketing Agency</title>
+  <meta name="description"
+    content="Social Dexters is an award-winning digital marketing agency specializing in web design, SEO, and social media management. We craft cinematic digital experiences that refuse to be ignored.">
+  <meta name="keywords" content="digital marketing, web design, SEO, social media management, digital agency">
+  <meta property="og:title" content="Social Dexters | Cinematic Digital Excellence">
+  <meta property="og:description"
+    content="We sculpt cinematic digital experiences for brands that refuse to be ignored.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Custom Glow Cursor -->
+  <div id="glow-cursor" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo-link">
+        <span class="logo-symbol">SD</span>
+        <span class="logo-text">Social Dexters</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="services.html" class="nav-link" id="nav-services">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link" id="nav-work">Work</a></li>
+        <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn-primary nav-cta" id="nav-cta-btn">Get Started</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="index.html" id="mob-home">Home</a></li>
+        <li><a href="services.html" id="mob-services">Services</a></li>
+        <li><a href="portfolio.html" id="mob-work">Work</a></li>
+        <li><a href="contact.html" id="mob-contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-section" aria-label="Hero section">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Digital Marketing Agency
+      </div>
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="line-1 reveal-text">We Make Brands</span>
+        <span class="line-2 reveal-text gradient-text">Impossible</span>
+        <span class="line-3 reveal-text">to Ignore.</span>
+      </h1>
+      <p class="hero-subtext reveal-text" id="hero-subtext">
+        Social Dexters sculpts cinematic digital experiences through expert web design,
+        strategic SEO, and social media mastery — merging neon aesthetics with
+        architectural precision.
+      </p>
+      <div class="hero-actions reveal-text" id="hero-actions">
+        <a href="services.html" class="btn-primary" id="hero-explore-btn">
+          Explore Services
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="portfolio.html" class="btn-ghost" id="hero-work-btn">View Our Work</a>
+      </div>
+      <div class="hero-stats reveal-text" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="250">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Brands Elevated</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Client Retention</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="12">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Industry Awards</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="hero-visual" aria-hidden="true">
+      <div class="floating-card card-1">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18M9 21V9" />
+          </svg>
+        </div>
+        <span>Web Design</span>
+        <span class="card-stat">+340% Engagement</span>
+      </div>
+      <div class="floating-card card-2">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.35-4.35" />
+          </svg>
+        </div>
+        <span>SEO Mastery</span>
+        <span class="card-stat">#1 Rankings</span>
+      </div>
+      <div class="floating-card card-3">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 4s-3 9-13 9S2 4 2 4" />
+            <path d="M6 18c0-4 2.5-6 6-6s6 2 6 6" />
+          </svg>
+        </div>
+        <span>Social Media</span>
+        <span class="card-stat">2.4M+ Reach</span>
+      </div>
+      <div class="hero-dashboard" id="hero-dashboard">
+        <div class="dashboard-header">
+          <div class="dash-dot"></div>
+          <div class="dash-dot"></div>
+          <div class="dash-dot"></div>
+          <span>analytics.socialdexters.com</span>
+        </div>
+        <div class="dashboard-chart">
+          <div class="chart-bars">
+            <div class="chart-bar" style="height:40%" data-delay="0"></div>
+            <div class="chart-bar" style="height:65%" data-delay="1"></div>
+            <div class="chart-bar" style="height:45%" data-delay="2"></div>
+            <div class="chart-bar" style="height:80%" data-delay="3"></div>
+            <div class="chart-bar" style="height:60%" data-delay="4"></div>
+            <div class="chart-bar" style="height:90%" data-delay="5"></div>
+            <div class="chart-bar" style="height:75%" data-delay="6"></div>
+          </div>
+          <div class="chart-line"></div>
+        </div>
+        <div class="dashboard-kpis">
+          <div class="kpi"><span class="kpi-val">↑ 127%</span><span>Traffic</span></div>
+          <div class="kpi"><span class="kpi-val">↑ 84%</span><span>Conversions</span></div>
+          <div class="kpi"><span class="kpi-val">↑ 3.2x</span><span>ROI</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scroll-indicator" aria-label="Scroll down">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <section class="marquee-section" aria-label="Trusted brands" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>Web Design</span><span class="marquee-dot">✦</span>
+        <span>SEO Optimization</span><span class="marquee-dot">✦</span>
+        <span>Social Media</span><span class="marquee-dot">✦</span>
+        <span>Brand Strategy</span><span class="marquee-dot">✦</span>
+        <span>Content Creation</span><span class="marquee-dot">✦</span>
+        <span>PPC Campaigns</span><span class="marquee-dot">✦</span>
+        <span>Analytics</span><span class="marquee-dot">✦</span>
+        <span>E-commerce</span><span class="marquee-dot">✦</span>
+        <span>Web Design</span><span class="marquee-dot">✦</span>
+        <span>SEO Optimization</span><span class="marquee-dot">✦</span>
+        <span>Social Media</span><span class="marquee-dot">✦</span>
+        <span>Brand Strategy</span><span class="marquee-dot">✦</span>
+        <span>Content Creation</span><span class="marquee-dot">✦</span>
+        <span>PPC Campaigns</span><span class="marquee-dot">✦</span>
+        <span>Analytics</span><span class="marquee-dot">✦</span>
+        <span>E-commerce</span><span class="marquee-dot">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services-section" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" id="services-label">What We Do</span>
+        <h2 class="section-title" id="services-heading">Services Built for <span class="gradient-text">Growth</span>
+        </h2>
+        <p class="section-subtitle">Three pillars of digital excellence — each designed to amplify your brand and drive
+          measurable results.</p>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+        <article class="service-card service-card--featured" id="service-webdesign">
+          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18M9 21V9" />
+            </svg>
+          </div>
+          <div class="service-num">01</div>
+          <h3 class="service-title">Web Design &amp; Development</h3>
+          <p class="service-desc">High-conversion, immersive digital interfaces that tell your story while maintaining
+            flawless usability across all devices and platforms.</p>
+          <ul class="service-features" role="list">
+            <li>Responsive &amp; Interactive Layouts</li>
+            <li>CMS &amp; E-commerce Architecture</li>
+            <li>Performance-Optimized Code</li>
+            <li>Conversion Rate Optimization</li>
+          </ul>
+          <a href="services.html#web-design" class="service-link" id="service-webdesign-link">
+            Explore Service
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="service-card" id="service-seo">
+          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+              <path d="M11 8v3l2 2" />
+            </svg>
+          </div>
+          <div class="service-num">02</div>
+          <h3 class="service-title">SEO &amp; Growth</h3>
+          <p class="service-desc">Data-driven search strategies that propel your brand to the top, capturing high-intent
+            audiences and driving organic growth at scale.</p>
+          <ul class="service-features" role="list">
+            <li>Technical SEO Audits</li>
+            <li>Content Strategy &amp; Optimization</li>
+            <li>Link Building Campaigns</li>
+            <li>Analytics &amp; Reporting</li>
+          </ul>
+          <a href="services.html#seo" class="service-link" id="service-seo-link">
+            Explore Service
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="service-card" id="service-social">
+          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </div>
+          <div class="service-num">03</div>
+          <h3 class="service-title">Social Media Management</h3>
+          <p class="service-desc">Orchestrating your brand narrative across every platform — from viral content creation
+            to community management and paid social campaigns.</p>
+          <ul class="service-features" role="list">
+            <li>Content Creation &amp; Scheduling</li>
+            <li>Community Management</li>
+            <li>Influencer Partnerships</li>
+            <li>Paid Social Advertising</li>
+          </ul>
+          <a href="services.html#social" class="service-link" id="service-social-link">
+            Explore Service
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process-section" id="process-section" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">How We Work</span>
+        <h2 class="section-title" id="process-heading">A Meticulous <span class="gradient-text">Process</span></h2>
+      </div>
+      <div class="process-steps" id="process-steps">
+        <div class="process-step" id="step-1">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Discovery &amp; Deep Dive</h3>
+            <p>We dissect your market, goals, and audience to find the unique hook that makes you unforgettable.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+        </div>
+        <div class="process-step" id="step-2">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Strategy &amp; Architecture</h3>
+            <p>Blueprinting your digital ecosystem with data-backed strategies tailored to your specific growth goals.
+            </p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+        </div>
+        <div class="process-step" id="step-3">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Cinematic Execution</h3>
+            <p>Applying layers of motion, precision design, and tonal refinement to achieve a prestige finish.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+        </div>
+        <div class="process-step" id="step-4">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Launch &amp; Scale</h3>
+            <p>Deploying your digital presence and continuously optimizing for peak performance and growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats / Impact Section -->
+  <section class="impact-section" id="impact-section" aria-labelledby="impact-heading">
+    <div class="impact-orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="impact-grid">
+        <div class="impact-text">
+          <span class="section-label">Our Impact</span>
+          <h2 class="section-title" id="impact-heading">Numbers That <span class="gradient-text">Speak</span></h2>
+          <p>Every metric we track tells a story of transformation. Our strategies don't just look good — they deliver
+            measurable, sustainable results for forward-thinking brands.</p>
+          <a href="portfolio.html" class="btn-primary" id="impact-see-work-btn">See Our Work</a>
+        </div>
+        <div class="impact-stats-grid">
+          <div class="impact-stat-card" id="impact-stat-1">
+            <span class="impact-stat-num" data-target="250">0</span><span class="impact-stat-symbol">+</span>
+            <span class="impact-stat-label">Brands Transformed</span>
+          </div>
+          <div class="impact-stat-card" id="impact-stat-2">
+            <span class="impact-stat-num" data-target="340">0</span><span class="impact-stat-symbol">%</span>
+            <span class="impact-stat-label">Avg. Traffic Increase</span>
+          </div>
+          <div class="impact-stat-card" id="impact-stat-3">
+            <span class="impact-stat-num" data-target="2">0</span><span class="impact-stat-symbol">.4M+</span>
+            <span class="impact-stat-label">Social Media Reach</span>
+          </div>
+          <div class="impact-stat-card" id="impact-stat-4">
+            <span class="impact-stat-num" data-target="98">0</span><span class="impact-stat-symbol">%</span>
+            <span class="impact-stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section" id="testimonials-section" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Client Voices</span>
+        <h2 class="section-title" id="testimonials-heading">What Clients <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card active" id="testimonial-1">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"Social Dexters completely transformed our online presence. Our website traffic tripled within 3
+            months and our social following grew by 400%. Absolutely cinematic work."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">AR</div>
+            <div>
+              <strong>Arjun Rathi</strong>
+              <span>CEO, TechNova Labs</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-2">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"The SEO strategy they built for us was nothing short of revolutionary. We went from page 4 to
+            ranking #1 for our most competitive keywords in just 6 months."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">SV</div>
+            <div>
+              <strong>Sneha Verma</strong>
+              <span>Marketing Director, LuxeWear</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-3">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"Their social media team is phenomenal. They didn't just manage our accounts — they built a
+            community. Our engagement rate went from 1.2% to over 8.5%."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">KM</div>
+            <div>
+              <strong>Kartik Mehta</strong>
+              <span>Founder, Ember Collective</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Testimonials navigation">
+        <button class="dot active" id="dot-1" role="tab" aria-selected="true" aria-controls="testimonial-1"></button>
+        <button class="dot" id="dot-2" role="tab" aria-selected="false" aria-controls="testimonial-2"></button>
+        <button class="dot" id="dot-3" role="tab" aria-selected="false" aria-controls="testimonial-3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="cta-section" aria-labelledby="cta-heading">
+    <div class="cta-orb-1" aria-hidden="true"></div>
+    <div class="cta-orb-2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-headline" id="cta-heading">Ready to Transcend<br>the <span class="gradient-text">Ordinary</span>?
+        </h2>
+        <p>Let's build something extraordinary together. Your brand deserves a digital presence that commands attention
+          and drives real results.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn-primary btn-lg" id="cta-primary-btn">
+            Start Your Journey
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="tel:+919876543210" class="btn-ghost" id="cta-call-btn">Call Us Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" id="footer-logo">
+            <span class="logo-symbol">SD</span>
+            <span class="logo-text">Social Dexters</span>
+          </a>
+          <p>Crafting cinematic digital experiences for brands that refuse to be ignored.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" id="footer-instagram"
+              aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" id="footer-linkedin"
+              aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" id="footer-twitter"
+              aria-label="Twitter/X">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="services.html#web-design" id="footer-web">Web Design</a></li>
+            <li><a href="services.html#seo" id="footer-seo">SEO &amp; Growth</a></li>
+            <li><a href="services.html#social" id="footer-social">Social Media</a></li>
+            <li><a href="services.html" id="footer-all-services">All Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul role="list">
+            <li><a href="portfolio.html" id="footer-portfolio">Our Work</a></li>
+            <li><a href="contact.html" id="footer-contact">Contact</a></li>
+            <li><a href="#" id="footer-privacy">Privacy Policy</a></li>
+            <li><a href="#" id="footer-terms">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="mailto:hello@socialdexters.com" id="footer-email">hello@socialdexters.com</a>
+          <a href="tel:+919876543210" id="footer-phone">+91 98765 43210</a>
+          <address>Mumbai, India</address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Social Dexters. Cinematic Digital Excellence.</p>
+        <p>Built with passion in India 🇮🇳</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
